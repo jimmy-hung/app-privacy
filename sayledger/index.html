@@ -36,8 +36,8 @@ article + article { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid v
 <h2>重點摘要</h2>
 <ul>
 <li>完整帳本存在你的裝置和你自己的 iCloud，開發者無法存取。</li>
-<li>開啟「分析與錯誤回報」時，部分記帳資訊會傳送到 Google 的 Firebase，包括商家、金額、分類與付款帳戶名稱。你可以隨時關閉。</li>
-<li>你說的原句和品項名稱不會傳送給開發者或 Firebase。</li>
+<li>你說的原句、品項、商家、金額與帳戶名稱不會傳送給開發者或 Firebase。</li>
+<li>本 App 使用 Firebase 分析使用情形與回報錯誤，你可以隨時關閉。</li>
 <li>本 App 透過 Google AdMob 顯示廣告。</li>
 </ul>
 
@@ -53,12 +53,13 @@ article + article { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid v
 <h2>分析與錯誤回報</h2>
 <p>「分析與錯誤回報」預設為開啟。本 App 使用 Firebase Analytics、Crashlytics 與 Performance Monitoring，了解使用情形並改善問題，可能蒐集：</p>
 <ul>
-<li>從語音或文字輸入儲存交易時的商家、金額、品項數量、收支類型、分類與付款帳戶名稱</li>
-<li>功能使用情形、瀏覽的畫面與購買紀錄</li>
+<li>從語音或文字輸入儲存交易時的品項數量、收支類型與預設分類（例如「飲食」）；自訂分類只會記錄為「自訂」，不會傳送名稱</li>
+<li>功能使用情形、瀏覽的畫面與購買「移除廣告」的紀錄</li>
 <li>當機紀錄、錯誤與效能資料</li>
 <li>App 安裝識別碼、裝置型號、系統版本，以及由 IP 位址推估的概略位置</li>
 </ul>
-<p>本 App 不會把這些資料連結到你的姓名或帳號。商家、分類與帳戶名稱是你輸入的內容，請避免在其中填寫個人敏感資訊。</p>
+<p>本 App 不會把這些資料連結到你的姓名或帳號。</p>
+<p>0.1.7 以前（含）的版本在開啟這項功能時，也會傳送商家、金額、分類與付款帳戶名稱。請更新到最新版本以停止傳送。</p>
 <p>本 App 也使用 Firebase Remote Config 取得廣告頻率等設定。這項服務會使用 App 安裝識別碼，不受上述開關影響。</p>
 
 <h2>廣告與追蹤</h2>
@@ -108,8 +109,8 @@ article + article { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid v
 <h2>Summary</h2>
 <ul>
 <li>Your full ledger is stored on your device and in your own iCloud. The developer cannot access it.</li>
-<li>While Analytics and Error Reporting is on, some transaction details are sent to Google's Firebase, including merchant, amount, category and payment account name. You can turn this off at any time.</li>
-<li>The sentences you say and item names are not sent to the developer or Firebase.</li>
+<li>The sentences you say, items, merchants, amounts and account names are not sent to the developer or Firebase.</li>
+<li>The app uses Firebase for usage analytics and error reporting. You can turn this off at any time.</li>
 <li>The app shows ads through Google AdMob.</li>
 </ul>
 
@@ -125,12 +126,13 @@ article + article { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid v
 <h2>Analytics and error reporting</h2>
 <p>Analytics and Error Reporting is on by default. The app uses Firebase Analytics, Crashlytics and Performance Monitoring to understand usage and fix problems. They may collect:</p>
 <ul>
-<li>Merchant, amount, number of items, transaction type, category and payment account name when you save a transaction from voice or text input</li>
-<li>Features used, screens viewed and purchase records</li>
+<li>Number of items, transaction type and default category (such as "Food") when you save a transaction from voice or text input. Custom categories are recorded only as "custom", without their names.</li>
+<li>Features used, screens viewed and records of "Remove Ads" purchases</li>
 <li>Crash logs, errors and performance data</li>
 <li>App installation identifiers, device model, system version, and approximate location estimated from the IP address</li>
 </ul>
-<p>The app does not link this data to your name or an account. Merchant, category and account names are text you enter, so please avoid putting sensitive personal information in them.</p>
+<p>The app does not link this data to your name or an account.</p>
+<p>Version 0.1.7 and earlier also send merchant, amount, category and payment account names while this setting is on. Update to the latest version to stop this.</p>
 <p>The app also uses Firebase Remote Config to get settings such as ad frequency. It uses an app installation identifier and is not affected by the setting above.</p>
 
 <h2>Advertising and tracking</h2>
